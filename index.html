@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TaxFlow Pro - Software de Gestión de Casos de Impuestos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Public+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#dee4de",
+              "inverse-on-surface": "#ecf2ed",
+              "surface-bright": "#f5fbf5",
+              "on-primary": "#ffffff",
+              "outline": "#6d7a73",
+              "on-error-container": "#93000a",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#426b59",
+              "on-secondary-fixed-variant": "#264e3e",
+              "tertiary-fixed": "#ffdad6",
+              "tertiary-container": "#b85751",
+              "secondary-fixed-dim": "#a5d0ba",
+              "on-secondary": "#ffffff",
+              "surface": "#f5fbf5",
+              "primary": "#00694c",
+              "error": "#ba1a1a",
+              "tertiary": "#993f3a",
+              "on-secondary-fixed": "#002115",
+              "on-tertiary-fixed": "#410003",
+              "surface-tint": "#006c4e",
+              "secondary-fixed": "#c0ecd6",
+              "primary-fixed": "#86f8c9",
+              "inverse-surface": "#2c322e",
+              "background": "#f5fbf5",
+              "primary-fixed-dim": "#68dbae",
+              "on-primary-container": "#f5fff7",
+              "inverse-primary": "#68dbae",
+              "surface-variant": "#dee4de",
+              "tertiary-fixed-dim": "#ffb3ad",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-primary-fixed-variant": "#00513a",
+              "surface-container-high": "#e4eae4",
+              "outline-variant": "#bccac1",
+              "surface-dim": "#d6dbd6",
+              "on-tertiary-container": "#fffbff",
+              "surface-container-low": "#eff5ef",
+              "on-primary-fixed": "#002115",
+              "surface-container-lowest": "#ffffff",
+              "secondary": "#3e6655",
+              "on-surface": "#171d1a",
+              "surface-container": "#eaefea",
+              "on-surface-variant": "#3d4943",
+              "primary-container": "#008560",
+              "on-background": "#171d1a",
+              "secondary-container": "#bdead3",
+              "on-tertiary-fixed-variant": "#7e2a27"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Public Sans"],
+              "label": ["Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        body {
+            font-family: 'Public Sans', sans-serif;
+            background-color: #f5fbf5;
+            color: #171d1a;
+        }
+        h1, h2, h3 {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="docked w-full top-0 sticky z-50 bg-[#f5fbf5] dark:bg-slate-900">
+<nav class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#00694c] text-2xl" data-icon="account_balance">account_balance</span>
+<span class="text-[#00694c] dark:text-[#008560] font-black text-xl tracking-tight">TaxFlow Pro</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#00694c] dark:text-[#008560] font-bold border-b-2 border-[#00694c] transition-colors" href="#">Inicio</a>
+<a class="text-[#3e6655] dark:text-slate-400 font-medium hover:bg-[#e4eae4] transition-colors px-2 py-1 rounded" href="#">Beneficios</a>
+<a class="text-[#3e6655] dark:text-slate-400 font-medium hover:bg-[#e4eae4] transition-colors px-2 py-1 rounded" href="#">Cómo funciona</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex bg-surface-container-high rounded-full p-1 items-center">
+<span class="px-3 py-1 text-xs font-bold rounded-full text-[#3e6655]">EN</span>
+<span class="px-3 py-1 text-xs font-bold rounded-full bg-primary-container text-on-primary-container">ES</span>
+</div>
+<button class="bg-primary text-on-primary px-5 py-2 rounded-lg font-bold text-sm active:scale-95 duration-150">
+                    Ingresar
+                </button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-20 pb-32 px-6">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<h1 class="text-5xl md:text-6xl font-extrabold text-on-surface leading-tight tracking-tight mb-6">
+                        Empodera tu Negocio de Preparación de Impuestos
+                    </h1>
+<p class="text-xl text-on-surface-variant mb-10 max-w-xl leading-relaxed">
+                        Agiliza la recopilación de documentos y la gestión de casos para clientes 1099 y W-2. Construido para el preparador independiente moderno.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold text-lg hover:opacity-90 transition-opacity active:scale-95">
+                            <a href="https://taxflow-pro-phi.vercel.app/login" style="color:inherit;text-decoration:none;">Unirse como preparador</a>
+                        </button>
+<button class="border-2 border-primary text-primary px-8 py-4 rounded-lg font-bold text-lg hover:bg-surface-container-low transition-colors">
+                            Ver Demostración
+                        </button>
+</div>
+</div>
+<div class="relative">
+<div class="bg-surface-container-low rounded-3xl p-4 shadow-2xl transform rotate-2">
+<img alt="Dashboard de impuestos profesional" class="rounded-2xl w-full h-auto object-cover grayscale-[0.2]" data-alt="Modern professional tax preparation software dashboard interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-lkP_-_wsyAMd-EP8AseAOqqmVWQkOCHu0Cwqs--YbDacpq9m4Smz1LIg6ve4K2Z-wjBp_qiKuswZj-dUgKqKHGc9vEk_4PpBlAEk6e5MB28d6P7-VCJ9ITSzZCDxNCpda3FnAU2puhNGBkRo0wDlpJcDsyJ60lpjKQwpLG9WwqtqBspK7NBRz1OM9lxpVsijf3FcxP8Lk14LWnsft26LA443FGAziBm0oixkDomnijlQxBqD9fzjxf9xT1E86JQszcK-Wduw9LZT"/>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -bottom-6 -left-6 bg-primary-container text-on-primary-container p-6 rounded-2xl shadow-xl hidden md:block">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-4xl" data-icon="verified_user">verified_user</span>
+<div>
+<p class="text-sm opacity-90">Seguridad de Grado Bancario</p>
+<p class="font-bold">Encriptación 256-bit</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pain Points Section -->
+<section class="bg-surface-container-low py-24 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<span class="text-primary font-bold tracking-widest uppercase text-sm">El Problema</span>
+<h2 class="text-3xl md:text-4xl font-extrabold mt-4">Deja de perder tiempo en procesos manuales</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Pain Point 1 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-sm border-b-4 border-tertiary">
+<div class="bg-tertiary-fixed text-on-tertiary-fixed-variant w-14 h-14 flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="forward_to_inbox">forward_to_inbox</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Persiguiendo documentos faltantes</h3>
+<p class="text-on-surface-variant">No más cadenas interminables de correos electrónicos. Nuestra plataforma automatiza los recordatorios para que tus clientes entreguen todo a tiempo.</p>
+</div>
+<!-- Pain Point 2 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-sm border-b-4 border-tertiary">
+<div class="bg-tertiary-fixed text-on-tertiary-fixed-variant w-14 h-14 flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="visibility_off">visibility_off</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Sin visibilidad del progreso</h3>
+<p class="text-on-surface-variant">Deja de adivinar en qué etapa se encuentra cada cliente. Obtén una vista panorámica de todo tu flujo de trabajo en tiempo real.</p>
+</div>
+<!-- Pain Point 3 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-sm border-b-4 border-tertiary">
+<div class="bg-tertiary-fixed text-on-tertiary-fixed-variant w-14 h-14 flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="inventory_2">inventory_2</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Clientes 1099 con cero registros</h3>
+<p class="text-on-surface-variant">Termina con el método de la caja de zapatos. Ofrece a tus clientes autónomos una forma sencilla de digitalizar gastos desde el primer día.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Section - Asymmetric Grid -->
+<section class="py-24 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="grid lg:grid-cols-12 gap-8">
+<div class="lg:col-span-5 flex flex-col justify-center">
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Beneficios Exclusivos</span>
+<h2 class="text-4xl font-extrabold mt-4 mb-8 leading-tight">Diseñado para la eficiencia del preparador</h2>
+<p class="text-lg text-on-surface-variant mb-8">Nuestra arquitectura permite procesar un 40% más de declaraciones por temporada eliminando el trabajo administrativo repetitivo.</p>
+<div class="flex items-center gap-4 text-primary font-bold cursor-pointer group">
+<span>Conoce todas las funciones</span>
+<span class="material-symbols-outlined group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container p-8 rounded-2xl">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="psychology">psychology</span>
+<h4 class="font-bold text-lg mb-2">Proceso de admisión guiado</h4>
+<p class="text-sm text-on-surface-variant">Cuestionarios inteligentes que solo piden lo necesario según el perfil del contribuyente.</p>
+</div>
+<div class="bg-primary text-on-primary p-8 rounded-2xl transform md:translate-y-8">
+<span class="material-symbols-outlined text-4xl mb-4" data-icon="folder_managed" style="font-variation-settings: 'FILL' 1;">folder_managed</span>
+<h4 class="font-bold text-lg mb-2">Almacenamiento organizado</h4>
+<p class="text-sm opacity-90">Los documentos se clasifican automáticamente por categoría fiscal y año fiscal.</p>
+</div>
+<div class="bg-surface-container p-8 rounded-2xl">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="query_stats">query_stats</span>
+<h4 class="font-bold text-lg mb-2">Seguimiento en tiempo real</h4>
+<p class="text-sm text-on-surface-variant">Tus clientes pueden subir gastos y ver sus deducciones estimadas durante todo el año.</p>
+</div>
+<div class="bg-surface-container p-8 rounded-2xl transform md:translate-y-8">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="link">link</span>
+<h4 class="font-bold text-lg mb-2">Enlace de referido</h4>
+<p class="text-sm text-on-surface-variant">Comparte tu enlace personalizado y permite que los clientes inicien su proceso en segundos.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How it Works Section -->
+<section class="bg-surface-container py-24 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-3xl md:text-4xl font-extrabold">Tu flujo de trabajo, simplificado</h2>
+</div>
+<div class="relative">
+<!-- Connector line (Desktop) -->
+<div class="hidden lg:block absolute top-1/2 left-0 w-full h-0.5 bg-outline-variant -translate-y-1/2 z-0"></div>
+<div class="grid lg:grid-cols-4 gap-12 relative z-10">
+<!-- Step 1 -->
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center text-2xl font-black mx-auto mb-6 outline outline-8 outline-[#eaefea]">1</div>
+<h3 class="font-bold text-xl mb-3">Crea tu cuenta</h3>
+<p class="text-on-surface-variant text-sm px-4">Configura tu perfil profesional y servicios en menos de 5 minutos.</p>
+</div>
+<!-- Step 2 -->
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center text-2xl font-black mx-auto mb-6 outline outline-8 outline-[#eaefea]">2</div>
+<h3 class="font-bold text-xl mb-3">Comparte tu enlace</h3>
+<p class="text-on-surface-variant text-sm px-4">Envía tu portal de admisión a tus clientes vía WhatsApp, email o redes sociales.</p>
+</div>
+<!-- Step 3 -->
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center text-2xl font-black mx-auto mb-6 outline outline-8 outline-[#eaefea]">3</div>
+<h3 class="font-bold text-xl mb-3">Revisa documentos</h3>
+<p class="text-on-surface-variant text-sm px-4">Recibe notificaciones inmediatas cuando el cliente complete su carga.</p>
+</div>
+<!-- Step 4 -->
+<div class="text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center text-2xl font-black mx-auto mb-6 outline outline-8 outline-[#eaefea]">4</div>
+<h3 class="font-bold text-xl mb-3">Cierra el caso</h3>
+<p class="text-on-surface-variant text-sm px-4">Finaliza la declaración y recibe tu pago. Todo en un solo lugar.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-24 px-6">
+<div class="max-w-4xl mx-auto bg-primary rounded-[2rem] p-12 md:p-20 text-center text-on-primary shadow-2xl relative overflow-hidden">
+<!-- Abstract pattern background -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg height="100%" preserveaspectratio="none" viewbox="0 0 100 100" width="100%">
+<path d="M0 100 L100 0 L100 100 Z" fill="white"></path>
+</svg>
+</div>
+<h2 class="text-4xl md:text-5xl font-extrabold mb-8 relative z-10">¿Listo para escalar tu negocio?</h2>
+<p class="text-xl opacity-90 mb-12 max-w-2xl mx-auto relative z-10">
+                    Únete a los cientos de preparadores que están transformando la forma en que gestionan sus impuestos esta temporada.
+                </p>
+<div class="relative z-10">
+<button class="bg-surface-container-lowest text-primary px-10 py-5 rounded-xl font-bold text-xl shadow-lg hover:bg-white transition-colors active:scale-95">
+                        <a href="https://taxflow-pro-phi.vercel.app/login" style="color:inherit;text-decoration:none;">Empezar gratis</a>
+                    </button>
+<p class="mt-6 text-sm opacity-75 italic">No se requiere tarjeta de crédito para comenzar.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-6 bg-[#eff5ef] dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#00694c] text-xl" data-icon="account_balance">account_balance</span>
+<span class="font-['Manrope'] font-bold text-[#171d1a] dark:text-slate-200">TaxFlow Pro</span>
+</div>
+<p class="font-['Public_Sans'] text-sm text-[#3e6655] dark:text-slate-400">© 2024 TaxFlow Pro. Todos los derechos reservados.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-['Public_Sans'] text-sm text-[#3e6655] dark:text-slate-400 hover:text-[#00694c] transition-all" href="#">Política de Privacidad</a>
+<a class="font-['Public_Sans'] text-sm text-[#3e6655] dark:text-slate-400 hover:text-[#00694c] transition-all" href="#">Términos de Servicio</a>
+<a class="font-['Public_Sans'] text-sm text-[#3e6655] dark:text-slate-400 hover:text-[#00694c] transition-all" href="#">Soporte</a>
+</div>
+<div class="flex gap-4">
+<a class="text-[#3e6655] opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+<a class="text-[#3e6655] opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined" data-icon="mail">mail</span></a>
+</div>
+</div>
+</footer>
+</body></html>
